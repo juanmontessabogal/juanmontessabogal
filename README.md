@@ -1,8 +1,8 @@
 ## Juan Montes Sabogal
 
-**Computer Engineering student · IT Intern (Data & BI) at Dental Network · Bogotá, Colombia**
+**Informatics Engineering student · IT Intern (Data & BI) at Dental Network · Bogotá, Colombia**
 
-I'm finishing Computer Engineering at Universidad de La Sabana, with an emphasis in Data Analytics.
+I'm finishing Informatics Engineering at Universidad de La Sabana, with an emphasis in Data Analytics.
 I build reports and data pipelines with Python, SQL and Power BI, I make websites, and I help users
 with IT support. Bilingual: Spanish and English (C1).
 
